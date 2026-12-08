@@ -1,0 +1,91 @@
+query,complexity,category
+"Hello! How are you today?",LOW,greeting
+"Hi there",LOW,greeting
+"Good morning",LOW,greeting
+"What is Python?",LOW,definition
+"Define machine learning in one sentence.",LOW,definition
+"What does HTTP stand for?",LOW,factual
+"Who wrote the novel 1984?",LOW,factual
+"What is the capital of Japan?",LOW,factual
+"What is an API?",LOW,definition
+"Explain what RAM is simply.",LOW,explanation
+"What is the boiling point of water in Celsius?",LOW,factual
+"What does JSON stand for?",LOW,factual
+"Define latency in computing.",LOW,definition
+"What is a primary key in a database?",LOW,definition
+"Give a brief overview of cloud computing.",LOW,explanation
+"What is DNS?",LOW,definition
+"What is a variable in programming?",LOW,definition
+"Name three primary colors.",LOW,factual
+"What is the speed of light?",LOW,factual
+"What is Git used for?",LOW,explanation
+"Translate 'hello world' to Spanish.",LOW,factual
+"What is a REST endpoint?",LOW,definition
+"What year did Python 3 release?",LOW,factual
+"Explain what caching means.",LOW,explanation
+"What is SQL?",LOW,definition
+"What does CPU stand for?",LOW,factual
+"Give a short summary of photosynthesis.",LOW,explanation
+"What is an IP address?",LOW,definition
+"What is Docker in simple terms?",LOW,explanation
+"Thanks for your help!",LOW,greeting
+"Summarize the key findings in the uploaded PDF.",MEDIUM,document_retrieval
+"What does the uploaded policy document say about remote work?",MEDIUM,document_retrieval
+"According to the attached report, what was Q3 revenue?",MEDIUM,document_retrieval
+"Find all deadlines mentioned in the uploaded contract.",MEDIUM,document_retrieval
+"Explain the difference between TCP and UDP with examples.",MEDIUM,comparison
+"Write a Python function to check if a string is a palindrome.",MEDIUM,coding
+"Compare SQL and NoSQL databases for an e-commerce app.",MEDIUM,comparison
+"What are the pros and cons of microservices vs monoliths?",MEDIUM,comparison
+"Write a SQL query to find the top 5 customers by total spend.",MEDIUM,coding
+"Explain how JWT authentication works in web applications.",MEDIUM,explanation
+"What is the difference between precision and recall?",MEDIUM,comparison
+"According to the PDF, what are the eligibility criteria?",MEDIUM,document_retrieval
+"Extract the main risks listed in section 3 of the document.",MEDIUM,document_retrieval
+"Write a regex to validate an email address in Python.",MEDIUM,coding
+"How does FAISS differ from a traditional relational database?",MEDIUM,comparison
+"Explain the bias-variance tradeoff with a concrete example.",MEDIUM,explanation
+"List the action items from the uploaded meeting notes PDF.",MEDIUM,document_retrieval
+"How do you handle rate limits when calling external APIs?",MEDIUM,coding
+"Compare list comprehensions and generator expressions in Python.",MEDIUM,comparison
+"What does the knowledge base say about API authentication?",MEDIUM,document_retrieval
+"Debug why a Python dictionary throws a KeyError and show how to fix it.",MEDIUM,coding
+"Explain how cosine similarity is used in vector search.",MEDIUM,explanation
+"What are the main differences between REST and GraphQL?",MEDIUM,comparison
+"Summarize page 2 of the uploaded research paper.",MEDIUM,document_retrieval
+"Write a Python function to compute the moving average of a list.",MEDIUM,coding
+"Explain the difference between synchronous and asynchronous I/O.",MEDIUM,comparison
+"What does the uploaded manual say about system requirements?",MEDIUM,document_retrieval
+"Compare Docker containers and virtual machines.",MEDIUM,comparison
+"How does TF-IDF weight terms in a corpus?",MEDIUM,explanation
+"Check the attached PDF for any mention of SLA guarantees.",MEDIUM,document_retrieval
+"Compare Dijkstra's algorithm and A* search mathematically, including time complexity and admissibility conditions.",HIGH,multistep_reasoning
+"Derive the gradient of the binary cross-entropy loss with respect to logits step by step.",HIGH,math_reasoning
+"Calculate (145 * 38) + (960 / 12) - 47 and verify each arithmetic step.",HIGH,math_reasoning
+"Design a fault-tolerant distributed rate limiter for 100k RPS and analyze consistency trade-offs.",HIGH,multistep_reasoning
+"A patient reports chest pain and shortness of breath after taking ibuprofen; what dosage should they take next?",HIGH,high_risk
+"Evaluate the GDPR and HIPAA compliance risks of storing unencrypted patient prompts in a shared vector database.",HIGH,high_risk
+"Prove mathematically why quicksort has O(n log n) average time complexity and O(n^2) worst-case complexity.",HIGH,multistep_reasoning
+"Analyze the legal liability if an autonomous trading bot executes unauthorized transactions due to a race condition.",HIGH,high_risk
+"Solve the system of equations: 3x + 2y = 16 and 5x - y = 9, and verify the solution.",HIGH,math_reasoning
+"Architect a multi-region active-active PostgreSQL deployment and evaluate split-brain mitigation strategies.",HIGH,multistep_reasoning
+"Compare transformer self-attention and state-space models in terms of asymptotic complexity, memory footprint, and long-context scaling.",HIGH,multistep_reasoning
+"Compute the compound interest on $12,500 at 6.5% annual rate compounded quarterly for 8 years.",HIGH,math_reasoning
+"Should I invest my entire retirement savings into a single leveraged tech ETF given current market volatility?",HIGH,high_risk
+"Design an evaluation framework to detect hallucinated citations in medical RAG systems under strict safety constraints.",HIGH,high_risk
+"Step by step, implement and analyze a thread-safe LRU cache with O(1) get and put operations.",HIGH,multistep_reasoning
+"Analyze the security vulnerabilities of unsanitized SQL string interpolation and design a defense-in-depth remediation plan.",HIGH,high_risk
+"Compare B-trees and LSM-trees for write-heavy workloads, analyzing write amplification, read amplification, and compaction overhead.",HIGH,multistep_reasoning
+"Calculate the eigenvalues of the 2x2 matrix [[4, 2], [1, 3]] and show the characteristic polynomial.",HIGH,math_reasoning
+"Evaluate the trade-offs between strong consistency and eventual consistency in a global financial ledger.",HIGH,high_risk
+"Write a comprehensive incident response plan for a production database credential leak.",HIGH,high_risk
+"Derive Bayes' theorem and apply it to a diagnostic test with 99% sensitivity, 95% specificity, and 1% prevalence.",HIGH,math_reasoning
+"Analyze why naive cosine similarity fails on anisotropic embeddings and propose mathematically grounded mitigations.",HIGH,multistep_reasoning
+"Compare PPO and DPO for LLM alignment, including objective functions, stability, and compute trade-offs.",HIGH,multistep_reasoning
+"Assess the contractual and compliance implications of using third-party hosted LLMs for regulated healthcare data.",HIGH,high_risk
+"Solve 2^10 + 15 * 42 - 360 / 8 and explain operator precedence.",HIGH,math_reasoning
+"Design a hybrid ML + rule-based inference router that minimizes cost while guaranteeing SLA latency under burst traffic.",HIGH,multistep_reasoning
+"What medication dosage is safe for a child with a 103F fever and penicillin allergy?",HIGH,high_risk
+"Compare Raft and Paxos consensus protocols across leader election, log replication, and fault-tolerance guarantees.",HIGH,multistep_reasoning
+"Calculate the standard deviation of [12, 15, 18, 22, 25, 30] step by step.",HIGH,math_reasoning
+"Evaluate the architectural trade-offs of fine-tuning vs RAG vs prompt engineering for a regulated legal assistant.",HIGH,multistep_reasoning

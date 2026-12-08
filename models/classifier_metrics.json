@@ -1,0 +1,85 @@
+{
+  "dataset_path": "C:\\Users\\mannan\\Desktop\\SpectoVX\\data\\training\\complexity_starter_dataset.csv",
+  "total_samples": 90,
+  "class_distribution": {
+    "LOW": 30,
+    "MEDIUM": 30,
+    "HIGH": 30
+  },
+  "holdout_test_size": 23,
+  "holdout_accuracy": 1.0,
+  "holdout_precision_weighted": 1.0,
+  "holdout_recall_weighted": 1.0,
+  "holdout_f1_weighted": 1.0,
+  "cv_5fold_accuracy": 0.9667,
+  "confusion_matrix_labels": [
+    "LOW",
+    "MEDIUM",
+    "HIGH"
+  ],
+  "confusion_matrix": [
+    [
+      8,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      0
+    ],
+    [
+      0,
+      0,
+      7
+    ]
+  ],
+  "classification_report": {
+    "LOW": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "MEDIUM": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "HIGH": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 7.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 23.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 23.0
+    }
+  },
+  "engineered_features": [
+    "char_length",
+    "word_count",
+    "avg_word_length",
+    "question_mark_count",
+    "sentence_count",
+    "conjunction_count",
+    "has_math_expression",
+    "has_multistep_reasoning",
+    "has_comparison",
+    "has_code_keywords",
+    "has_doc_keywords",
+    "has_risk_keywords"
+  ],
+  "note": "Trained on a small, manually curated starter dataset (90 queries). Metrics reflect this controlled starter distribution and should be re-evaluated when replaced with a larger production benchmark."
+}
